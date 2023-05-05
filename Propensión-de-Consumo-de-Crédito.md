@@ -1,0 +1,1 @@
+[Proyecto_de_Bases_de_datos_para_Propensi_n_de_Cr_dito.pdf](https://github.com/LarryTobonS/Curriculum/files/11410632/Proyecto_de_Bases_de_datos_para_Propensi_n_de_Cr_dito.pdf)
