@@ -1,0 +1,1 @@
+[Proyecto_de_Bases_de_datos_para_Propensión_de_Crédito.pdf](https://github.com/LarryTobonS/Repository/files/11615788/Proyecto_de_Bases_de_datos_para_Propension_de_Credito.pdf)
